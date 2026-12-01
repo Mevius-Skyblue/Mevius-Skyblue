@@ -1,6 +1,7 @@
 ### Hi, I'm Jungwon 👋
 
 ACCA Affiliate · CFA Level II Candidate
+
 Degrees in Applied Accounting and International Business. Interested in deals, valuation and credit.
 I build analysis tools with **Claude Code** and focus on checking the results: rules fixed before testing, separate re-calculation, and honest reporting of what did and did not work.
 
